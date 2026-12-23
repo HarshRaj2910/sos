@@ -1,0 +1,11 @@
+{
+  "appId": "com.lifelink.sos.demo",
+  "appName": "LifeLink",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
